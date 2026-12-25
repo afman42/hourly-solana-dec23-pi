@@ -45,7 +45,7 @@ const HOLD_MIN_SCORE = -0.05;
 const REBALANCE_EVERY = 3;
 
 /** Share of equity the book may hold, in bps (cash buffer for fees and slippage). */
-const INVEST_BPS = 9_200n;
+const INVEST_BPS = 4_600n;
 /** Skip a buy whose modelled constant-product impact exceeds this. */
 const MAX_IMPACT_BPS = 250n;
 
